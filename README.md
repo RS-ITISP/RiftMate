@@ -188,7 +188,7 @@ I requisiti di dominio derivano dall'ambiente applicativo di League of Legends.
 | Amministratore | Eliminare contenuti inappropriati | Mantenere l'ambiente sicuro e conforme |
 ---
 # Diagramma dei Casi d'Uso
-Cartella/Diagramma_CasiUso.png
+![Casi d'uso](Cartella/Diagramma_CasiUso.png)
 ---
 # Analisi SWOT
 
